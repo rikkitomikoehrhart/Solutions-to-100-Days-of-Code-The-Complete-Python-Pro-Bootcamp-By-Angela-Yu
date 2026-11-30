@@ -1,0 +1,21 @@
+{
+    "accept": "*/*",
+    "accept-encoding": "gzip, deflate",
+    "accept-language": "en-US,en;q=0.9",
+    "authorization": "SAPISIDHASH 1796059769_9bbc248a30025b3316d4cec7270d159e5030539f_u SAPISID1PHASH 1796059769_9bbc248a30025b3316d4cec7270d159e5030539f_u SAPISID3PHASH 1796059769_9bbc248a30025b3316d4cec7270d159e5030539f_u",
+    "connection": "keep-alive",
+    "content-encoding": "gzip",
+    "content-type": "application/json",
+    "cookie": "__Secure-YNID=CvIBCAUSpAEBDB6PDCHykysg_14F1DQLLGNgwoH0USo-JVI7g-lHDlo2kPI8mnwt0OL3ZDFbVJ-3LQ5Cx_6jPgK7UkKIjICWDWSuKYvrd0n6ZTF1A9rAcbwmelSIMMvFZH7ksCdv1MQz2WLNMv_Bz17WqhfAcSPE-ChxIllmiW_YryAgM8RfceunrVHdZl9dcdG0_obBg5OimCfo5WvCsU39CPgMmWvg8JlLzSgFMkUBHFj1augZ39H715nw3Sc7zADv024CSwESGKeeRW6z2z2dxTrsEtXhx-zx8qoKRe-Px2CDfolGn49-lAAKlskhab3OvQo; VISITOR_INFO1_LIVE=wY7pBGEnnig; VISITOR_PRIVACY_METADATA=CgJVUxIEGgAgTw%3D%3D; __Secure-ROLLOUT_TOKEN=CI6l1rjguoCoLRD5j4e2_v6XAxjZlLHNmLCYAw%3D%3D; PREF=tz=America.Chicago&f4=4000000&f6=40000000&f7=100; SID=g.a000FQldNm0wADyxPsPG4av8oFmESE5-ItttOW4BVEjf3LfbPktbFg2ZLyk20Bc0-xaoqR8l-gACgYKAeYSARASFQHGX2Mi260eewlsqgYFFZLWjjmEsBoVAUF8yKor-YR4tBH8SFyET0Hu5mq20076; __Secure-1PSIDTS=sidts-CjUBnJZzalh-Sv600pgqlu43wbv2OGI8KdEelRPqqlgTviAtj46ygUc8HL8I9_cPaHABayfA9xAA; __Secure-3PSIDTS=sidts-CjUBnJZzalh-Sv600pgqlu43wbv2OGI8KdEelRPqqlgTviAtj46ygUc8HL8I9_cPaHABayfA9xAA; __Secure-1PSID=g.a000FQldNm0wADyxPsPG4av8oFmESE5-ItttOW4BVEjf3LfbPktbK9ls1021TmGPyANvlPaiEwACgYKAeISARASFQHGX2MiJ-PsyIzvJo_3JlYfOZGAbBoVAUF8yKp7ZmXM9yyQcQdqV-nesDGT0076; __Secure-3PSID=g.a000FQldNm0wADyxPsPG4av8oFmESE5-ItttOW4BVEjf3LfbPktb8luZ9HP2Qf6CKqfFX0fjSgACgYKAQoSARASFQHGX2MiNAYxCl2VYrP0KQ-YW7_zUhoVAUF8yKrI-PfrQeudne37jT7CacDb0076; HSID=AozD1YK-weI6kcQBS; SSID=A4MD4fqHhcCFPDg_o; APISID=Vgc2cc_2K93qZHP8/APMJ82t6dUI9IV-LH; SAPISID=jl2xzygEffKPkQMk/AamF8tQ3nTWfOVAbe; __Secure-1PAPISID=jl2xzygEffKPkQMk/AamF8tQ3nTWfOVAbe; __Secure-3PAPISID=jl2xzygEffKPkQMk/AamF8tQ3nTWfOVAbe; SIDCC=APD_SKGrrvXTVWJ_oemR4Egh8yXs1tLM0YpdVLVGK4hVMBb3Gaczc2KCQ_f4TkK2KguWorFqMqg; __Secure-1PSIDCC=APD_SKEYle1TaOG2XbrghUL1bt3x3jRf3UvrJbIe5wM9AOCcsMHesLI7MTsur7clcy3-MpQ67b0; __Secure-3PSIDCC=APD_SKGNTlTHCM18vJVbvtm9scGnOBdAs2Gf5A9JNMb9DReYWv6_a0ZcQOt1_Yo3EdaHWSjRdw; LOGIN_INFO=AFmmF2swRQIhAOYWd8R0S-kiq1udNj90RKgnaPdVlImfZsZNmYLunOE4AiANexPd7KBey5eeeEFSJcr8l_RECsm3PTyGCjW8Tqkq6w:QUQ3MjNmekI5Q1NUTWZtckJaTlJtVlNOcnN2cG43Tm0zeVVlNld0TlpIb3RMTEZZUTRNN1ZtVmprSTllNVVQZ3dFRHRZVWJ5YVBJcFJYbXhiOUxWOVAtanB2ejJmdjVMblJjUEJUUXlLYl8zWDRDS3kzM294OVhsZWZJdVZFYXpqRnNuVEZ2eXlNYW9GaE5KMG03RVlDMS1OX2RUV0x1VTZB; YSC=O-WvP7kpp3w; _gcl_au=1.1.1138210676.1796058851; ST-1db7ds5=csn=0kui0fYEst-ZTcuA&itct=CNQGEIi8BCITCNX29uKbsJgDFQmzwgEdvCwrWcoBBNF0e-s%3D",
+    "origin": "https://music.youtube.com",
+    "priority": "u=0",
+    "referer": "https://music.youtube.com/",
+    "te": "trailers",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:88.0) Gecko/20100101 Firefox/88.0",
+    "x-goog-authuser": "0",
+    "x-goog-visitor-id": "Cgt3WTdwQkdFbm5pZyiz5LbYBjIKCgJVUxIEGgAgT2LKAgrHAkN2SUJDQVVTcEFFQkRCNlBEQ0h5a3lzZ18xNEYxRFFMTEdOZ3dvSDBVU28tSlZJN2ctbEhEbG8ya1BJOG1ud3QwT0wzWkRGYlZKLTNMUTVDeF82alBnSzdVa0tJaklDV0RXU3VLWXZyZDBuNlpURjFBOXJBY2J3bWVsU0lNTXZGWkg3a3NDZHYxTVF6MldMTk12X0J6MTdXcWhmQWNTUEUtQ2h4SWxsbWlXX1lyeUFnTThSZmNldW5yVkhkWmw5ZGNkRzBfb2JCZzVPaW1DZm81V3ZDc1UzOUNQZ01tV3ZnOEpsTHpTZ0ZNa1VCSEZqMWF1Z1ozOUg3MTVudzNTYzd6QUR2MDI0Q1N3RVNHS2VlUlc2ejJ6MmR4VHJzRXRYaHgteng4cW9LUmUtUHgyQ0Rmb2xHbjQ5LWxBQUtsc2toYWIzT3ZRbw%3D%3D",
+    "x-origin": "https://music.youtube.com",
+    "x-youtube-bootstrap-logged-in": "true",
+    "x-youtube-client-name": "67",
+    "x-youtube-client-version": "1.20261124.13.00-canary_control_1.20261128.03.00"
+}
