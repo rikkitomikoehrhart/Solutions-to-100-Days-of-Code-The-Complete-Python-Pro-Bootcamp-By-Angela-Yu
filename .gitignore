@@ -221,3 +221,4 @@ __marimo__/
 
 
 chrome_profile/
+.env
